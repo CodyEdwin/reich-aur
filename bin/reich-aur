@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""reich-aur launcher (repo and installed layouts)."""
+import os
+import sys
+
+here = os.path.dirname(os.path.realpath(__file__))
+parent = os.path.dirname(here)
+for candidate in (parent, os.path.join(parent, "lib"), here):
+    if os.path.isdir(os.path.join(candidate, "reich_aur")):
+        sys.path.insert(0, candidate)
+        break
+
+from reich_aur.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
