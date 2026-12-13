@@ -40,3 +40,7 @@ into [ReichArch](https://github.com/CodyEdwin/ReichArch) and invoked as
 
 Bump `VERSION` in `core.py`, update `CHANGELOG.md`, tag `vX.Y.Z`, and sync
 `ReichArch/app/src/main/assets/bootstrap/reich-aur`.
+
+## Language policy
+
+- **JVM/Android code: Java only. Never Kotlin.**
